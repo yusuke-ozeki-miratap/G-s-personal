@@ -1,0 +1,41 @@
+/* ここから下に記載していく */
+
+/* ※まずは練習のため手動で入力中！ */
+
+/* 黄色の英語タイトル */
+.Englishtitle1 /*yellow*/{
+    color: rgb(185, 185, 41);
+    font-size: 24px;
+    font font-weight: bold;
+    
+}
+/* 黒文字の英語タイトル */
+.Englishtitle2 /*black*/ {
+    color: black;
+    font-size: 24px;
+    font font-weight: bold;
+    
+}
+
+/* 日本語タイトル */
+.Japanesetitle {
+    color: black;
+    font-size: 18px;
+    font font-weight: bold;
+}
+
+/* pタグの条件 */
+p {
+    color: black;
+    font-size: 16px;
+    margin: 10px 0;
+    padding: 0;
+}
+
+/* ulタグの条件 */
+ul {
+    color: black;
+    font-size: 16px;
+    margin: 10px 0;
+    padding: 0;
+}
