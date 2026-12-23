@@ -14,78 +14,201 @@
 
 <body>
     <!-- HTMLを記述する START -->
-     <div class="Japanesetitle">
-     <h1>メインビジュアル</h1>
-     <ul>
-        <li>・セカイを変えるチーズを作ろう</li>
-        <li>・チーズ職人養成学校「チーズアカデミーTOKYO」</li>
-    </ul>
+
+    <div class="header">
+        <div class="logo">
+            <img src="./img/header_logo.png" alt="ロゴ">
+        </div>
+        <!-- aタグでリンク、指定先をhrefとidで指定 -->
+        <div class="container">
+            <a class="box" href="#about">ABOUT</a>
+            <a class="box" href="#course">COURSE</a>
+            <a class="box" href="#news">NEWS</a>
+            <a class="box" href="#access">ACCESS</a>
+            <a class="box" href="#contact">CONTACT</a>
+        </div>
+    </div>
+    
+
+    <div class="main-visual">
+        <img src="./img/mainbg.png" alt="メインビジュアル">
+        <div class="main-visual-text">
+            <p class="main-copy">セカイを変えるチーズを作ろう</p>
+            <p class="sub-copy">チーズ職人養成学校「チーズアカデミーTOKYO」</p>
+        </div>
+    </div>
+
+
+
+     <div>
+        <h2 class="Englishtitle1" id="about">ABOUT</h2>
+            <p class="AboutText">チーズアカデミーについて</p>
+        <div>
+            <p class="AboutText">チーズアカデミーは、チーズ職人養成学校です。</p>
+            <!-- 改行 -->
+            <p class="AboutText2">チーズの素晴らしさを、自給自足を通じて、できるだけ多くの人に知っていただきたい。</p>
+            <p class="AboutText">そして、食卓にはいつもチーズがあった、あの頃の当たり前をこの手で取り戻したい。</p>
+            <!-- 改行 -->
+            <p class="AboutText">そんな思いから、チーズ職人養成学校「チーズアカデミーTOKYO」は歩みを始めています。</p>
+            <!-- 改行 -->
+            <p class="AboutText2">卒業後、チーズ自給自足のバックアップはもちろんのこと、</p>
+            <p class="AboutText3">チーズ職人への就職・転職もサポートします。</p>
+        </div>
      </div>
 
-     <div class="Englishtitle2">
-        <h2>■About</h2>
-        <ul>
-        <li>チーズアカデミーは、チーズ職人養成学校です。</li>
-        <li>チーズの素晴らしさを、自給自足を通じて、できるだけ多くの人に知っていただきたい。</li>
-        <li>そして、食卓にはいつもチーズがあった、あの頃の当たり前をこの手で取り戻したい。</li>
-        <li>そんな思いから、チーズ職人養成学校「チーズアカデミーTOKYO」は歩みを始めています。</li>
-        <li>卒業後、チーズ自給自足のバックアップはもちろんのこと、チーズ職人への就職・転職もサポートします。</li>
-        </ul>
+    <div class="AboutImage">
+        <img src="./img/about_04.jpg" alt="about_04">
+        <img src="./img/about_03.jpg" alt="about_03">
+        <img src="./img/about_02.jpg" alt="about_02">
+        <img src="./img/about_01.jpg" alt="about_01">
+    </div>
+    
+    <div>
+        <h2 class="Englishtitle2" id="course">COURSE</h2>
+        <div class="AboutText4">
+        <p>未経験者でもスタートできるよう、カリキュラムは多くの専門家や</p>
+        <p>現役チーズ職人のアドバイスのもと、作られました。</p>
+        </div>
+    </div>
+
+    <div class="CourseFeature">
+        <img src="./img/course_01.jpg" alt="course_01">
+        <div class="CourseFeaturePanel">
+            <div class="CourseFeatureText">
+                <h3 class="Coursetitle">本格的な農園を使った実地研修</h3>
+                <p>チーズアカデミーでは、本格的な農園を使った実地研修を行うことができます。プロとして活躍するチーズ職人も使用するような、広大で環境も整った農園を余すところなく使い、卒業時には本格的なチーズを自分の力で作れる実践力の養成を目指します。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Flexboxの並び順を左右反転する指定（     画像が右、テキストパネルが左。）
+     row-reverseは、横並び（row）の順番を反対にします。-->
+    <div class="CourseFeature CourseFeature--reverse">
+        <img src="./img/course_02.jpg" alt="course_02">
+        <div class="CourseFeaturePanel">
+            <div class="CourseFeatureText">
+                <h3 class="Coursetitle">必要な知識もしっかりと取得</h3>
+                <p>チーズ作りには、しっかりとした食に関する知識が欠かせません。チーズアカデミーでは、一流講師陣による、チーズ作りに必要ないろはを余すところなく学べます。チーズそのものでなく、栄養学全般を学ぶことも可能ですので、チーズ以外への展開も夢ではないでしょう。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="CourseFeature">
+        <img src="./img/course_03.jpg" alt="course_03">
+        <div class="CourseFeaturePanel">
+            <div class="CourseFeatureText">
+                <h3 class="Coursetitle">卒業制作はティスティング審査あり</h3>
+                <p>チーズアカデミーでは最後の2ヶ月間で卒業制作を実施。卒業制作として、チーズ作りを実際に行います。卒業後、一般参加によるティスティング審査があるため、作り手の目線だけでなく、消費者の目線から、卒業制作作品としてのチーズを、しっかりと評価いただくことができます。</p>
+            </div>
+        </div>
+    </div>
+
+ <!-- ニュースはあとで確認 -->
+    <div >
+        <h2 class="Englishtitle1" id="news">NEWS</h2>
+            <h3 class="Japanesetitle">ニュース</h3>
      </div>
 
-     <div class="Englishtitle1">
-        <h2>■Course</h2>
-        <p>未経験からでもスタートができるよう</p>
-        <p>カリキュラムは多くの専門家や現役チーズ職人のアドバイスのもと、作られました。</p>
-        <p>必要な知識もしっかりと取得</p>
-        <p>チーズ作りには、しっかりとした食に関する知識が欠かせません。</p>
-        <p>チーズアカデミーでは、一流講師陣による、チーズ作りに必要ないろはを余すところなく学べます。</p>
-        <p>チーズそのものでなく、栄養学全般を学ぶことも可能ですので、
-        <p>チーズ以外への展開も夢ではないでしょう。</p>
+     <div class="NewsImage">
+        <article class="NewsCard">
+            <img src="./img/news_img.jpg" alt="チーズピザ">
+            <div class="NewsCardText">
+                <time datetime="2016-11-18">2016/11/18</time>
+                <p class="NewsCardText2">チーズアカデミー卒業生のコスゲさんによるチーズだけをふんだんに使用した話題のピザ屋「Kosuge Pizza」が渋谷でオープンしました！</p>
+            </div>
+        </article>
+        <article class="NewsCard">
+            <img src="./img/news_img.jpg" alt="チーズピザ">
+            <div class="NewsCardText">
+                <time datetime="2016-11-18">2016/11/18</time>
+                <p class="NewsCardText2">チーズアカデミー卒業生のコスゲさんによるチーズだけをふんだんに使用した話題のピザ屋「Kosuge Pizza」が渋谷でオープンしました！</p>
+            </div>
+        </article>
+        <article class="NewsCard">
+            <img src="./img/news_img.jpg" alt="チーズピザ">
+            <div class="NewsCardText">
+                <time datetime="2016-11-18">2016/11/18</time>
+                <p class="NewsCardText2">チーズアカデミー卒業生のコスゲさんによるチーズだけをふんだんに使用した話題のピザ屋「Kosuge Pizza」が渋谷でオープンしました！</p>
+            </div>
+        </article>
+     </div>
+    
+     <div class="More">
+       <h2>More</h2>
+     </div>
+*-
+
+<!-- 地図埋め込み含む -->
+    <div class="Englishtitle2 Access">
+        <h2 class="Englishtitle2" id="access">Access</h2>
+        <h3 class="Japanesetitle">会社情報</h3>
+        <!-- iframe作成 -->
+        <iframe
+            class="access-map"
+            src="https://maps.google.com/maps?q=東京都港区北青山3-5-6%20青朋ビル2F&amp;output=embed"
+            title="チーズアカデミーTOKYO周辺の地図"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+        <dl class="AccessInfo">
+            <dt>学校名</dt>
+            <dd>チーズアカデミーTOKYO</dd>
+            <dt>事務所所在地</dt>
+            <dd>〒107-0061東京都港区北青山3-5-6 青朋ビル2F</dd>
+            <dt>TEL</dt>
+            <dd>03-5413-5045</dd>
+            <dt>FAX</dt>
+            <dd>03-5413-5046</dd>
+            <dt>MAIL</dt>
+            <dd>dummy@cheeseacademy.tokyo</dd>
+        </dl>
     </div>
 
     <div class="Englishtitle2">
-        <h2>■NEWS</h2>
-        <p>チーズアカデミー卒業生のコスゲさんによるチーズだけをふんだんに使用した話題のピザ屋</p>
-         <p>「Kosuge Pizza」が渋谷でオープンしました！</p>
-
-    </div>
-
-    <div class="Englishtitle2">
-        <h2>■Access</h2>
-        <p>学校名 チーズアカデミーTOKYO</p>
-        <p>事務所所在地 〒107-0061東京都港区北青山3-5-6 青朋ビル2F</p>
-        <p>TEL 03-5413-5045</p>
-        <p>FAX 03-5413-5046</p>
-        <p>MAIL dummy@cheeseacademy.tokyo</p>
-    </div>
-
-    <div class="Englishtitle2">
-        <h2>■Contact</h2>
-        <p>説明会お申し込み・お問い合わせ</p>
+        <h2 id="contact">Contact</h2>
+        <p class="Aboutp">説明会お申し込み・お問い合わせ</p>
         <p>ぜひ1度、足を運んでみませんか。説明会は随時開催中。</p>
         <p>その他、お問い合わせもお気軽にどうぞ。お待ちしております。</p>
         <p>※チーズアカデミーは実際には存在しません。</p>
         <p>間違っても問い合わせしないようお願いいたします。</p>
     </div>
 
+<!-- フォーム -->
+    <form class="contact-form">
+        <div class="contact-row">
+            <label class="contact-title" for="discovery-source">チーズアカデミーを知ったきっかけ</label>
+            <div class="contact-parts">
+                <select class="contact-control" id="discovery-source" name="discovery-source">
+                    <option value="">選択してください</option>
+                    <option value="google">google検索</option>
+                    <option value="sns">SNS</option>
+                    <option value="referral">紹介</option>
+                    <option value="pass-by">たまたま通りかかった</option>
+                    <option value="other">その他</option>
+                </select>
+            </div>
+        </div>
 
-<div>
-<!-- ※以下メディアクエリで作成すること -->
-チーズアカデミーを知ったきっかけ
-・google検索
-・SNS
-・紹介
-・たまたま通りかかった
-・その他
+        <div class="contact-row">
+            <span class="contact-title">志望動機</span>
+            <div class="contact-parts contact-options">
+                <label><input type="checkbox" name="motivation" value="startup"> 起業をしたい</label>
+                <label><input type="checkbox" name="motivation" value="employment"> チーズ系企業に就職・転職したい</label>
+                <label><input type="checkbox" name="motivation" value="work"> チーズと関わる仕事をしており、仕事に生かしたい</label>
+                <label><input type="checkbox" name="motivation" value="knowledge"> チーズの教養を身につけたい</label>
+            </div>
+        </div>
 
+        <div class="contact-row">
+            <label class="contact-title" for="contact-details">詳細</label>
+            <div class="contact-parts">
+                <textarea class="contact-control contact-details" id="contact-details" name="details"></textarea>
+            </div>
+        </div>
 
-志望動機選択肢
-・起業をしたい
-・チーズ系企業に就職・転職したい
-・チーズと関わる仕事をしており、仕事に生かしたい
-・チーズの教養を身につけたい
-</div>
+        <button class="contact-submit" type="submit">送信</button>
+    </form>
+
 
     <!-- HTMLを記述する END -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>

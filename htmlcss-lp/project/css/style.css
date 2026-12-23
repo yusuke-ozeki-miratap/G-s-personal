@@ -1,20 +1,374 @@
 /* ここから下に記載していく */
 
-/* ※まずは練習のため手動で入力中！ */
+/* paddhigは、要素の内側の余白を指定するプロパティです。 */
+/* marginは、要素の外側の余白を指定するプロパティです。 */
+/* gap：並んだ画像と画像の間だけに空きを作る
+padding：親要素の端と中身の間に空きを作る
+
+/* display:flexで要素を横並びにする */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+/* flex-shrinkは、親要素の幅が狭くなったときに、子要素を縮小するかを指定します。（0,しない、1,する） */
+.logo {
+    flex-shrink: 1 ;
+}
+
+/* blockは縦に積み重ね、幅、高さ、余白を指定できる箱にする */
+.logo img {
+    display: block;
+    height: 60px;
+    padding: 0;
+    border: 0;
+    margin: 0;
+}
+
+/* class="container" */
+/* 横並びしたい要素をラップしているブロックに適用する */
+.container {
+  display: flex;  /* 上部メニュー */
+  font-size: 21px;
+  border: 0;
+  padding: 50px;
+  align-items: center;
+  gap: 30px;
+}
+
+.container .box {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* mainvisualは生成してます */
+/* 1,position:rerativeは本来の位置からずらす（absoluteの起点にする） */
+.main-visual {
+    position: relative;
+}
+/* 2,display:blockは縦に積み重ね、幅、高さ、余白を指定する */
+.main-visual img {
+    display: block;
+    width: 100%;
+    height: 80%;
+    margin: 0 0 30px 0;
+}
+
+/* 3,position: absoluteはrelativeを基準として他の要素に重ねて配置すること */
+/*  transform: translate(-50%, -50%) 文字ブロックを自身の幅と高さの半分だけ左上へ移動*/
+/*  text-align: center;文字ブロックの中央が画像中央に揃った状態で、文章自体も中央揃えになる*/
+.main-visual-text {
+    position: absolute;
+    /* display: flex; */
+    justify-content:space-between;
+    font-size: 50px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.main-copy {
+    margin: 0;
+    font-size: 40px;
+    width: 100%;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+    padding:  0 30px 0;
+}
+
+.sub-copy {
+    margin: 30px 0 0 0;
+    font-size: 24px;
+    width: 100%;
+    color: white;
+    letter-spacing: 7px;
+}
+
+
 
 /* 黄色の英語タイトル */
 .Englishtitle1 /*yellow*/{
-    color: rgb(185, 185, 41);
+    color: #ffd61a;
     font-size: 24px;
-    font font-weight: bold;
+    font-weight: bold;
+    text-align: center;
+    padding: 0 0 0 0;
+    margin: 60px 0 30px 0;
+}
+
+/* これを入れないと行間が詰まるけどよくわからない */
+.Aboutp{
+    color: black;
+    font-size: 16px;
+    text-align: center;
     
 }
-/* 黒文字の英語タイトル */
-.Englishtitle2 /*black*/ {
+
+.AboutText{
+    color: black;
+    font-size: 16px;
+    margin: 0 0 60px 0;
+    text-align: center;
+}
+
+.AboutText2{
+    color: black;
+    font-size: 16px;
+    text-align: center;
+    /* margin: 60px; */
+}
+
+.AboutText3{
+    color: black;
+    font-size: 16px;
+    text-align: center;
+    margin: 0 0 80px 0;
+}
+
+.AboutText4{
+    color: black;
+    font-size: 16px;
+    text-align: center;
+    margin: 30px 0 60px 0;
+}
+
+/* 画像横並びのため */
+.AboutImage {
+    display: flex;
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* 親要素の中にある画像への指定 */
+.AboutImage img {
+    display: block;
+    flex: 0 0 25%;
+    width: 25%;
+    height: auto;
+}
+
+/* 黄色の英語タイトル */
+.Englishtitle2 /*Black*/{
     color: black;
     font-size: 24px;
-    font font-weight: bold;
+    font-weight: bold;
+    text-align: center;
+    margin: 60px 0 30px 0;   
+}
+
+/* コースの表示 */
+.Coursetitle {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 120px 0 0 0;
+    text-align: center;
+    width: auto;
+}
+
+/* ここのdisplay:flexで画像とテキストブロックが横並びに（親要素） */
+.CourseFeature {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+/* Flexboxの並び順を左右反転する指定。 */
+.CourseFeature--reverse {
+    flex-direction: row-reverse;
+}
+
+.CourseFeature img {
+    box-sizing: border-box;
+    /* このflexで親の幅に対する基本幅を設定 */
+    flex: 0 0 50%;
+    min-width: 0;
+    display: block;
+    object-fit: cover;
+}
+
+.CourseFeaturePanel {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    /* ここでも基本幅を設定 */
+    flex: 0 0 50%;
+    /* 背景色の指定 */
+    background-color: #fafafa;
+    padding: 0 0 120px 0;
+}
+
+.CourseFeatureText {
+    /* box-sizing: border-box; は、
+    CSSで要素の幅や高さに padding と border を含める指定です。 */
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 50px;
+}
+
+.CourseFeatureText h3 {
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+.CourseFeatureText p {
+    margin: 0;
+    line-height: 1.8;
+    text-align: left;
+}
+
+@media (max-width: 480px) {
+    .CourseFeature {
+        flex-direction: column;
+    }
+
+    .CourseFeature img,
+    .CourseFeaturePanel {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .CourseFeature img {
+        height: auto;
+    }
+
+}
+
+/* COURSE画像左 */
+/* .CourseImageleft { */
+    width: 50%;
+    margin: 40px 0;
+}
+
+/* COURSE画像右 */
+/* .CourseImageright { */
+    width: 50%;
+    margin: 0 0 40px auto;
+}
+
+/* なぜかこれを無くすとニューズのピザ画像がふくらむ */
+.CourseImageleft img,
+.CourseImageright img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
     
+
+/* News */
+.NewsImage {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.NewsCard {
+    flex: 0 1 300px;
+    min-width: 0;
+    background-color: #fafafa;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.NewsCard img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    object-fit: cover;
+}
+
+.NewsCardText {
+    padding: 30px 0 0 0;
+}
+
+.NewsCardText2{
+    padding: 24px 0 0 0;
+}
+
+.NewsCard time {
+    display: block;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.NewsCard p {
+    margin: 0;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.NewsCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* MoreをNEWS画像の下で中央配置 */
+.More{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: white;
+    background-color: rgb(185, 185, 33);
+    width: 300px;
+    height: 60px;
+    margin: 60px auto;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* ホバーアクション */
+.More:hover {
+    background-color: rgb(145, 145, 25);
+    transform: scale(1.05);
+}
+
+.Access {
+    box-sizing: border-box;
+    padding: 40px;
+    background-color: #fafafa;
+}
+
+.Accessh3{
+    color: black;
+    font-size: 16px;
+    text-align: center;
+    margin: 30px;   
+}
+
+
+/* アクセスのマップ埋め込み */
+.access-map {
+    display: block;
+    width: 100%;
+    max-width: auto;
+    height: 450px;
+    margin: 30px auto;
+    border: 0;
+}
+
+.AccessInfo {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 50px;
+    row-gap: 30px;
+    /* 内容に合わせた幅に調整 */
+    width: fit-content;
+    /* max-width: 100%：画面が狭いときに、横にはみ出しにくくします。 */
+    max-width: 100%;
+    /* 左右の余白を均等にして、項目全体を画面の中央に置きます。 */
+    margin: 60px auto;
+    color: black;
+    font-size: 16px;
+    text-align: left;
 }
 
 /* 日本語タイトル */
@@ -22,14 +376,17 @@
     color: black;
     font-size: 18px;
     font font-weight: bold;
+    text-align: center;
+    margin:30px 0 60px 0;
 }
 
-/* pタグの条件 */
-p {
+/* pタグの条件 */p {
     color: black;
     font-size: 16px;
     margin: 10px 0;
     padding: 0;
+    text-align: center;
+    
 }
 
 /* ulタグの条件 */
@@ -38,4 +395,106 @@ ul {
     font-size: 16px;
     margin: 10px 0;
     padding: 0;
+    text-align: center;
 }
+
+
+/* ↓ここからコンタクトフォームのやつ */
+.contact-form {
+    width: 640px;
+    max-width: calc(100% - 32px);
+    margin: 40px auto;
+}
+
+.contact-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.contact-title,
+.contact-parts {
+    box-sizing: border-box;
+}
+
+.contact-title {
+    flex: 0 0 240px;
+    padding: 8px 12px 0 0;
+    text-align: left;
+}
+
+.contact-parts {
+    flex: 0 0 400px;
+}
+
+.contact-control {
+    display: block;
+    box-sizing: border-box;
+    width: 328px;
+    max-width: 100%;
+    height: 36px;
+    border: 1px solid #bfbfbf;
+    background-color: white;
+    font: inherit;
+}
+
+.contact-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-options label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.contact-options input {
+    margin-top: 2px;
+}
+
+.contact-details {
+    height: 150px;
+    resize: vertical;
+}
+
+.contact-submit {
+    display: block;
+    width: 300px;
+    height: 60px;
+    margin: 30px auto;
+    border: 0;
+    background-color: rgb(185, 185, 33);
+    color: white;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-submit:hover {
+    background-color: rgb(145, 145, 25);
+}
+
+@media (max-width: 680px) {
+    .contact-form {
+        width: calc(100% - 32px);
+        max-width: none;
+    }
+
+    .contact-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .contact-title,
+    .contact-parts {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .contact-title {
+        padding: 0;
+    }
+}
+

@@ -1,0 +1,41 @@
+html
+
+
+css
+
+paddhig：要素の内側の余白を指定するプロパティ（要素自体を起点とした絶対的な余白）
+
+margin：要素の外側の余白を指定するプロパティ（AとBという相対的な余白）
+
+gap：並んだ画像と画像の間だけに空きを作る
+
+display: flex：親要素に指定し、その直下の子要素を横一列に並べます。
+
+display: block;は、画像をインライン要素ではなくブロック要素として扱う指定です。
+画像がインラインのままだと、文字と同じ行に並ぶ扱いになり、画像の下に小さな隙間ができることがあります。
+blockにするとその隙間を防ぎやすくなり、幅や高さも調整しやすくなります。
+
+justify-content: space-between：子要素の間に残った空間を均等に配ります。
+
+<a>はリンクを作るHTMLタグです。
+    href="#〇〇"をクリックしたときに、id="〇〇"がついた場所へと移動
+ex）
+<div class="container">
+            <a class="box" href="#about">ABOUT</a>
+
+ <h2 class="Englishtitle1" id="about">ABOUT</h2>
+
+ box-sizing: border-box; CSSで要素の幅や高さに padding と border を含める指定です。
+
+
+<dt>と<dd>は、用語とその説明・値を表すHTMLタグです。これらを<dl>（説明リスト）の中に並べて使います。
+
+▼iframeでのgooglemap埋め込みについて
+iframeは、別のWebページを自分のページ内に表示するためのHTML要素です。
+今回のコードでは、Google Mapsの地図ページをAccess欄に埋め込んでいます
+src：Google Mapsに表示する住所を渡します。output=embedは埋め込み用の表示を指定しています。
+&amp;：HTML上でURLの&を表す書き方です。ブラウザがURLとして読み込むときは&になります。
+title：地図の内容を読み上げソフトなどに伝えます。
+loading="lazy"：地図が画面に近づくまで読み込みを遅らせます。
+allowfullscreen：地図を全画面表示できるようにします。
+CSSでは、地図の幅を親要素に合わせつつ最大900px、高さ450pxにしています。style.css
